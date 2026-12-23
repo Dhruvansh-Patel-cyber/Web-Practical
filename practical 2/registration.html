@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f4f8;
+      color: #222;
+      margin: 0;
+      padding: 20px;
+    }
+    main {
+      max-width: 600px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+    }
+    h1, h2 { color: #264a94; text-align: center; }
+    label { display: block; margin-top: 14px; }
+    input:not([type="radio"]), select {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 8px;
+      margin-top: 4px;
+    }
+    fieldset { margin-top: 14px; }
+    fieldset label { display: inline-block; margin: 0 16px 0 0; }
+    button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 10px;
+      background: #3b6fd8;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid #999; padding: 8px; text-align: left; }
+    th { background: #3b6fd8; color: white; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Student Registration Form</h1>
+
+    <form>
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" pattern="[0-9]{10}"
+             title="Enter a 10-digit phone number" required>
+
+      <label for="dob">Date of Birth</label>
+      <input type="date" id="dob" name="dob" required>
+
+      <fieldset>
+        <legend>Gender</legend>
+        <label><input type="radio" name="gender" value="male" required> Male</label>
+        <label><input type="radio" name="gender" value="female"> Female</label>
+        <label><input type="radio" name="gender" value="other"> Other</label>
+      </fieldset>
+
+      <label for="course">Course</label>
+      <select id="course" name="course" required>
+        <option value="">Select a course</option>
+        <option>BCA</option>
+        <option>B.Sc Computer Science</option>
+        <option>B.Com</option>
+        <option>BBA</option>
+        <option>B.Tech</option>
+      </select>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <h2>Student List</h2>
+    <table>
+      <thead>
+        <tr><th>Name</th><th>Roll Number</th><th>Course</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Aarav Sharma</td><td>101</td><td>BCA</td></tr>
+        <tr><td>Priya Patel</td><td>102</td><td>B.Sc Computer Science</td></tr>
+        <tr><td>Rahul Verma</td><td>103</td><td>B.Com</td></tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>
